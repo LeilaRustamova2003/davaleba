@@ -15,6 +15,9 @@ let userName = "LeylaRustamova";
 const info = `name: ${studentName}\nUsername: ${userName}`;
 
 console.log(info);
+// an
+let courseName = studentName;
+console.log(courseName);
 
 // როგორ უნდა გამოვასწოროთ ერორი
 const test = 25;
